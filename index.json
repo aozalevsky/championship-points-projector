@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T19:08:31.131Z",
+ "generatedAt": "2026-12-24T09:00:45.927Z",
  "seasons": {
   "motogp": [
    1949,
@@ -230,12 +230,5 @@
   "motogp/1950": 2,
   "motogp/1949": 2
  },
- "errors": [
-  "motogp 2026: motogp API request failed (401) for /results/seasons",
-  "motogp 2025: motogp API request failed (401) for /results/seasons",
-  "moto2 2026: motogp API request failed (401) for /results/seasons",
-  "moto2 2025: motogp API request failed (401) for /results/seasons",
-  "moto3 2026: motogp API request failed (401) for /results/seasons",
-  "moto3 2025: motogp API request failed (401) for /results/seasons"
- ]
+ "errors": []
 }
