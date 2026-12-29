@@ -230,5 +230,12 @@
   "motogp/1950": 2,
   "motogp/1949": 2
  },
- "errors": []
+ "errors": [
+  "motogp 2026: motogp API request failed (401) for /results/seasons",
+  "motogp 2025: motogp API request failed (401) for /results/seasons",
+  "moto2 2026: motogp API request failed (401) for /results/seasons",
+  "moto2 2025: motogp API request failed (401) for /results/seasons",
+  "moto3 2026: motogp API request failed (401) for /results/seasons",
+  "moto3 2025: motogp API request failed (401) for /results/seasons"
+ ]
 }
