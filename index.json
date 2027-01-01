@@ -230,5 +230,9 @@
   "motogp/1950": 2,
   "motogp/1949": 2
  },
- "errors": []
+ "errors": [
+  "motogp 2027: no events found for the 2027 season",
+  "moto2 2027: no Moto2 class in the 2027 season (classes: MotoGP)",
+  "moto3 2027: no Moto3 class in the 2027 season (classes: MotoGP)"
+ ]
 }
